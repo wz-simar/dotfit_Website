@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wellnessz.dottfit",
+      "sha256_cert_fingerprints": [
+        "4D:BB:B0:07:5F:8B:3F:F6:F9:62:C5:3A:3A:4E:09:B9:F1:5A:E7:50:63:2F:98:22:F9:77:94:82:57:C4:5C:D0"
+      ]
+    }
+  }
+]
